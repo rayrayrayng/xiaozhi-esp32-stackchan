@@ -82,7 +82,7 @@
 #define SAFE_PITCH_MAX 85
 
 // Where the head is sent once boot has secured the position it powered up in.
-#define BOOT_INIT_YAW_DEG 0
+#define BOOT_INIT_YAW_DEG 8
 // Level is about 5 on this neck, not 0 and not 45. The servo's own zero sits below the
 // horizon and its travel is upward only, so 0 points at the desk; 45 is roughly where the
 // head rests before power is applied, which makes it an easy value to mistake for neutral and
